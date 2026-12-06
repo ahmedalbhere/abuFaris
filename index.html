@@ -1,619 +1,258 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="لعبة تعليمية تفاعلية للأطفال لتعلم أسماء الحيوانات باللغة العربية - طور مهارات طفلك في القراءة والإملاء بطريقة ممتعة">
-    <meta name="keywords" content="لعبة عربية, تعليم الأطفال, أسماء الحيوانات, لعبة تعليمية, ألعاب عربية, تعليم القراءة">
-    <meta name="author" content="لعبة الحيوانات الذكية">
-    <meta property="og:title" content="لعبة الحيوانات الذكية - تعلم أسماء الحيوانات بالعربية">
-    <meta property="og:description" content="لعبة تعليمية ممتعة للأطفال لتعلم أسماء الحيوانات وطريقة كتابتها باللغة العربية">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="لعبة الحيوانات الذكية">
-    <meta name="twitter:description" content="لعبة عربية تعليمية للأطفال - تعلم أسماء الحيوانات">
-    <meta name="google-site-verification" content="XIcTZUC33lJCv30PX7pLx9a8OIbagmwmbTouWh0kw3Y" />
-    <!-- Structured Data for SEO -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "EducationalGame",
-        "name": "لعبة الحيوانات الذكية",
-        "description": "لعبة تعليمية تفاعلية لتعليم الأطفال أسماء الحيوانات باللغة العربية",
-        "educationalUse": "تعليم القراءة والإملاء",
-        "learningResourceType": "لعبة تعليمية",
-        "typicalAgeRange": "5-10",
-        "language": "ar",
-        "author": {
-            "@type": "Organization",
-            "name": "العاب تعليمية عربية"
-        },
-        "accessibilityFeature": ["textToSpeech", "largePrint", "highContrast"],
-        "accessibilityHazard": "none",
-        "educationalAlignment": {
-            "@type": "AlignmentObject",
-            "alignmentType": "educationalSubject",
-            "educationalFramework": "المنهج التعليمي العربي",
-            "targetName": "مفردات اللغة العربية"
-        }
-    }
-    </script>
-    
-    <title>لعبة الحيوانات الذكية - تعلم أسماء الحيوانات بالعربية</title>
-    
-    <!-- Favicon Base64 encoded -->
-    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTMyIDZDMjAuOTU0IDYgMTIgMTQuOTU0IDEyIDI2QzEyIDMzLjg0NiAxNi43NjMgNDAuNDYyIDI0IDQyLjQ4NlY0OC4zOEMyMy45ODIgNDguOTI3IDIzLjk0IDQ5LjQ2NiAyMy44NzUgNTBDMjMuNzU3IDUwLjY5OSAyMy4zODcgNTEuMzE1IDIyLjg2IDUxLjczOEMyMi4zMzMgNTIuMTYxIDIxLjY4NiA1Mi4zNjMgMjEuMDM1IDUyLjMwNUMyMC4zODQgNTIuMjQ2IDE5Ljc3NyA1MS45MzMgMTkuMzM1IDUxLjQzOEMxOC44OTIgNTAuOTQzIDE4LjY0OSA1MC4zMDMgMTguNjQ5IDQ5LjY0M0MxOC42NDkgNDguOTgzIDE4Ljg5MiA0OC4zNDMgMTkuMzM1IDQ3Ljg0OEMxOS43NzcgNDcuMzUzIDIwLjM4NCA0Ny4wNCAyMS4wMzUgNDYuOTgyQzIxLjY4NiA0Ni45MjMgMjIuMzMzIDQ3LjEyNSAyMi44NiA0Ny41NDhDMjMuMzg3IDQ3Ljk3MSAyMy43NTcgNDguNTg3IDIzLjg3NSA0OS4yODZDMjMuOTQyIDQ5LjgwMiAyMy45ODIgNTAuMzIgMjQgNTAuODRWNTAuODRDMTYuNjQyIDUwLjg0IDEwLjg0IDQ1LjAzOCAxMC44NCAzNy42OEMxMC44NCAzMC4zMjIgMTYuNjQyIDI0LjUyIDI0IDI0LjUyQzMxLjM1OCAyNC41MiAzNy4xNiAzMC4zMjIgMzcuMTYgMzcuNjhDMzcuMTYgNDUuMDM4IDMxLjM1OCA1MC44NCAyNCA1MC44NFY0Mi40ODZDMzEuMjM3IDQwLjQ2MiAzNiAzMy44NDYgMzYgMjZDMzYgMTQuOTU0IDI3LjA0NiA2IDE2IDZIMzJaIiBmaWxsPSIjMjE5NkYzIi8+CjxwYXRoIGQ9Ik0yNCA0Mi40ODZWNDguMzhDMjMuOTggNDguOTI3IDIzLjkzOCA0OS40NjYgMjMuODczIDUwQzIzLjc1NSA1MC42OTkgMjMuMzg1IDUxLjMxNSAyMi44NTggNTEuNzM4QzIyLjMzMSA1Mi4xNjEgMjEuNjg0IDUyLjM2MyAyMS4wMzMgNTIuMzA1QzIwLjM4MiA1Mi4yNDYgMTkuNzc1IDUxLjkzMyAxOS4zMzMgNTEuNDM4QzE4Ljg5IDUwLjk0MyAxOC42NDcgNTAuMzAzIDE4LjY0NyA0OS42NDNDMTguNjQ3IDQ4Ljk4MyAxOC44OSA0OC4zNDMgMTkuMzMzIDQ3Ljg0OEMxOS43NzUgNDcuMzUzIDIwLjM4MiA0Ny4wNCAyMS4wMzMgNDYuOTgyQzIxLjY4NCA0Ni45MjMgMjIuMzMxIDQ3LjEyNSAyMi44NTggNDcuNTQ4QzIzLjM4NSA0Ny45NzEgMjMuNzU1IDQ4LjU4NyAyMy44NzMgNDkuMjg2QzIzLjk0IDQ5LjgwMiAyMy45OCA1MC4zMiAyNCA1MC44NFY1MC44NEMxNi42NDIgNTAuODQgMTAuODQgNDUuMDM4IDEwLjg0IDM3LjY4QzEwLjg0IDMwLjMyMiAxNi42NDIgMjQuNTIgMjQgMjQuNTJDMzEuMzU4IDI0LjUyIDM3LjE2IDMwLjMyMiAzNy4xNiAzNy42OEMzNy4xNiA0NS4wMzggMzEuMzU4IDUwLjg0IDI0IDUwLjg0VjQyLjQ4NkMzMS4yMzcgNDAuNDYyIDM2IDMzLjg0NiAzNiAyNkMzNiAxNC45NTQgMjcuMDQ2IDYgMTYgNkgzMkMyMC45NTQgNiAxMiAxNC45NTQgMTIgMjZDMTIgMzMuODQ2IDE2Ljc2MyA40MC40NjIgMjQgNDIuNDg2WiIgZmlsbD0idXJsKCNwYWludDBfbGluZWFyXzY4MF8xKSIvPgo8ZGVmcz4KPGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzY4MF8xIiB4MT0iMTIiIHkxPSI2IiB4Mj0iMzYiIHkyPSI1MCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgo8c3RvcCBzdG9wLWNvbG9yPSIjMjE5NkYzIi8+CjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzAwQkNEWCIvPgo8L2xpbmVhckdyYWRpZW50Pgo8L2RlZnM+Cjwvc3ZnPgo=" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik05NiAxNkM0OS42NCAxNiAxMi44OCA0OS4wNCA2LjQgOTMuNkM1LjA2IDEwMi44IDMuOSAxMTIuMDggMyAxMjEuNDRDMi4xMiAxMzAuNTIgMS45NiAxMzkuNjQgMi41MiAxNDguNzJDMy4zNiAxNjIuMDQgMTEuNDQgMTc0LjA4IDI0LjA4IDE4MC44QzMxLjk2IDE4NS40IDQxLjI0IDE4OCA1MC41NiAxODhINzIuNDhDODEuNiAxODggOTAuNjggMTg1LjkyIDk5LjIgMTgxLjk2QzEwNy43NiAxNzguMDQgMTE2LjA4IDE3My42IDEyNC4xNiAxNjguNzJDMTM4LjQ4IDE2MC40IDE1My4zNiAxNTIuOTIgMTY2Ljg4IDE0My4yQzE4MS40OCAxMzIuNjQgMTkyIDExNC40IDE5MiA5NkMxOTIgNDMuMDggMTQ4LjkyIDAgOTYgMFYxNloiIGZpbGw9IiMyMTk2RjMiLz4KPHBhdGggZD0iTTk2IDE0MS43NkM5NiAxNTcuNzYgODIuNTYgMTcwLjcyIDY2LjQgMTcwLjcyQzUwLjI0IDE3MC43MiAzNi44IDE1Ny43NiAzNi44IDE0MS43NkMzNi44IDEyNS43NiA1MC4yNCAxMTIuOCA2Ni40IDExMi44QzgyLjU2IDExMi44IDk2IDEyNS43NiA5NiAxNDEuNzZaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMTU1LjIgMTQxLjc2QzE1NS4yIDE1Ny43NiAxNDEuNzYgMTcwLjcyIDEyNS42IDE3MC43MkMxMDkuNDQgMTcwLjcyIDk2IDE1Ny43NiA5NiAxNDEuNzZDOTYgMTI1Ljc2IDEwOS40NCAxMTIuOCAxMjUuNiAxMTIuOEMxNDEuNzYgMTEyLjggMTU1LjIgMTI1Ljc2IDE1NS4yIDE0MS43NloiIGZpbGw9IiNGRkNFMDAiLz4KPC9zdmc+Cg==">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-    * {
-        box-sizing: border-box;
-        font-family: "Cairo", Arial, sans-serif;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أبو فارس | نقل وشراء الأثاث المستعمل في الرياض</title>
+<meta name="description" content="أبو فارس: نقل وشراء الأثاث المستعمل، فك وتركيب وتغليف داخل وخارج الرياض. تواصل معنا الآن.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#101a2e;
+  --navy-2:#18243d;
+  --gold:#f2b632;
+  --gold-dark:#d99a12;
+  --cream:#fbf7ec;
+  --text:#1b2438;
+  --muted:#6b7385;
+  --wa:#25d366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Tajawal",Tahoma,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.8}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.container{width:min(1100px,92%);margin-inline:auto}
 
-    body {
-        margin: 0;
-        background: linear-gradient(135deg, #1a6bc4, #00bcd4);
-        min-height: 100vh;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        direction: rtl;
-        padding: 20px;
-    }
+/* Header */
+header{position:sticky;top:0;z-index:50;background:var(--navy);border-bottom:3px solid var(--gold)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.logo{font-size:1.7rem;font-weight:900;color:#fff}
+.logo span{color:var(--gold)}
+.nav ul{display:flex;gap:26px;list-style:none}
+.nav ul a{color:#dfe4ee;font-weight:500}
+.nav ul a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;font-weight:700;font-size:1.05rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold-dark)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-line{border-color:#fff;color:#fff}
+.btn-line:hover{background:#fff;color:var(--navy)}
 
-    .game-card {
-        background: #ffffff;
-        width: 95%;
-        max-width: 480px;
-        border-radius: 24px;
-        padding: 25px;
-        box-shadow: 0 20px 40px rgba(0,0,0,.3);
-        text-align: center;
-        position: relative;
-        overflow: hidden;
-    }
+/* Hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:80px 0 120px}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 15% 20%,rgba(242,182,50,.18),transparent 45%),
+  linear-gradient(135deg,transparent 60%,rgba(242,182,50,.07) 60%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(3.4rem,9vw,6.4rem);font-weight:900;line-height:1.1;margin-bottom:10px}
+.tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:clamp(1.1rem,2.6vw,1.6rem);padding:4px 22px;border-radius:12px;margin-bottom:18px}
+.hero p.sub{font-size:1.25rem;color:#d4d9e6;margin-bottom:8px}
+.hero p.slogan{font-size:1.5rem;font-weight:800;color:var(--gold);margin:18px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-art{display:flex;justify-content:center}
+.hero-art svg{width:100%;max-width:480px;height:auto}
+.skyline{position:absolute;bottom:0;inset-inline:0;height:70px;fill:var(--gold);opacity:.9}
 
-    .game-card::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        height: 6px;
-        background: linear-gradient(90deg, #ff9800, #ff5722, #4caf50, #2196f3);
-    }
+/* Sections */
+section{padding:84px 0}
+.title{text-align:center;margin-bottom:48px}
+.title h2{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:900;color:var(--navy)}
+.title h2::after{content:"";display:block;width:70px;height:5px;background:var(--gold);border-radius:4px;margin:10px auto 0}
+.title p{color:var(--muted);margin-top:10px}
 
-    h1 {
-        margin: 0 0 8px;
-        color: #1a6bc4;
-        font-size: 28px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-    }
+.services{background:var(--cream)}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border-radius:18px;padding:34px 22px;text-align:center;border:1px solid #eadfc3;box-shadow:0 8px 24px rgba(16,26,46,.06);transition:transform .25s}
+.card:hover{transform:translateY(-6px)}
+.icon{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;border:3px solid var(--gold);background:var(--navy);display:grid;place-items:center}
+.icon svg{width:36px;height:36px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.35rem;color:var(--navy);margin-bottom:6px}
+.card p{color:var(--muted);font-size:1rem}
 
-    .level-info {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 15px;
-        padding: 0 5px;
-    }
+/* Why */
+.why{background:var(--navy);color:#fff}
+.why .title h2{color:#fff}
+.why .title p{color:#b9c1d3}
+.why-list{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.why-item{border-inline-start:4px solid var(--gold);padding:6px 18px}
+.why-item h3{color:var(--gold);font-size:1.3rem}
+.why-item p{color:#cdd3e1}
 
-    .level {
-        font-size: 16px;
-        color: #555;
-        font-weight: 600;
-    }
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.step{text-align:center;padding:10px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:56px;height:56px;margin:0 auto 14px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:900;font-size:1.5rem}
+.step h3{color:var(--navy)}
+.step p{color:var(--muted)}
 
-    .score {
-        font-size: 16px;
-        color: #ff5722;
-        font-weight: 700;
-    }
+/* Contact */
+.contact{background:linear-gradient(135deg,var(--gold) 0 55%,#ffd36b 55%);padding:70px 0}
+.contact-box{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.contact h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;color:var(--navy);line-height:1.4}
+.contact p{color:#3a3320;font-size:1.15rem;margin-top:8px}
+.phone{direction:ltr;unicode-bidi:embed;font-size:2.2rem;font-weight:900;color:var(--navy);display:block;margin:8px 0 18px}
+.contact .cta{justify-content:flex-start}
+.contact .btn-line{border-color:var(--navy);color:var(--navy)}
+.contact .btn-line:hover{background:var(--navy);color:#fff}
+.area{background:var(--navy);color:#fff;border-radius:18px;padding:28px}
+.area h3{color:var(--gold);margin-bottom:6px}
 
-    .target {
-        font-size: 24px;
-        margin: 20px 0;
-        font-weight: bold;
-        color: #333;
-        background: #f9f9f9;
-        padding: 12px;
-        border-radius: 15px;
-        border: 2px dashed #4caf50;
-    }
+footer{background:#0b1220;color:#9aa3b8;text-align:center;padding:22px 0;font-size:.95rem}
+footer b{color:var(--gold)}
 
-    .answer {
-        min-height: 50px;
-        border-radius: 12px;
-        background: #f1f8ff;
-        margin-bottom: 20px;
-        font-size: 28px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border: 2px solid #2196f3;
-        color: #1a6bc4;
-        font-weight: bold;
-        letter-spacing: 2px;
-        transition: all 0.3s;
-    }
+.wa-float{position:fixed;bottom:20px;inset-inline-start:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
 
-    .grid {
-        display: grid;
-        grid-template-columns: repeat(5, 1fr);
-        gap: 12px;
-        margin-bottom: 20px;
-    }
-
-    .box {
-        background: linear-gradient(145deg, #e3f2fd, #bbdefb);
-        border-radius: 15px;
-        height: 65px;
-        font-size: 24px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        transition: all 0.2s;
-        font-weight: bold;
-        color: #1a6bc4;
-        box-shadow: 0 5px 10px rgba(0,0,0,.1);
-        user-select: none;
-    }
-
-    .box:hover {
-        transform: translateY(-5px);
-        background: linear-gradient(145deg, #bbdefb, #90caf9);
-    }
-
-    .box:active {
-        transform: scale(0.95);
-    }
-
-    .box.used {
-        visibility: hidden;
-    }
-
-    .success {
-        background: linear-gradient(to right, #4caf50, #8bc34a);
-        color: white;
-        padding: 15px;
-        border-radius: 15px;
-        margin-top: 20px;
-        font-size: 20px;
-        font-weight: bold;
-        animation: pulse 1.5s infinite;
-    }
-
-    .wrong {
-        background: #ffebee;
-        border: 2px solid #ff5722;
-        color: #ff5722;
-        animation: shake 0.5s;
-    }
-
-    .finish {
-        color: #4caf50;
-        font-size: 26px;
-        font-weight: bold;
-        padding: 20px;
-        background: #f1f8e9;
-        border-radius: 15px;
-        margin: 20px 0;
-    }
-
-    .progress-container {
-        width: 100%;
-        height: 10px;
-        background: #e0e0e0;
-        border-radius: 5px;
-        margin: 15px 0 25px;
-        overflow: hidden;
-    }
-
-    .progress-bar {
-        height: 100%;
-        background: linear-gradient(to right, #4caf50, #8bc34a);
-        width: 0%;
-        transition: width 0.5s;
-    }
-
-    .animal-emoji {
-        font-size: 40px;
-        margin: 10px 0;
-        height: 60px;
-    }
-
-    .hint {
-        font-size: 14px;
-        color: #666;
-        margin-top: 5px;
-    }
-
-    /* تحسينات إضافية للSEO والوصول */
-    .sr-only {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0, 0, 0, 0);
-        white-space: nowrap;
-        border: 0;
-    }
-
-    .seo-content {
-        display: none;
-    }
-
-    @keyframes pulse {
-        0% { transform: scale(1); }
-        50% { transform: scale(1.05); }
-        100% { transform: scale(1); }
-    }
-
-    @keyframes shake {
-        0%, 100% { transform: translateX(0); }
-        10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
-        20%, 40%, 60%, 80% { transform: translateX(5px); }
-    }
-
-    @media (max-width: 500px) {
-        .game-card {
-            padding: 20px;
-        }
-        
-        .grid {
-            gap: 10px;
-        }
-        
-        .box {
-            height: 55px;
-            font-size: 22px;
-        }
-    }
-
-    /* تحسينات إضافية للتوافق مع الشاشات المختلفة */
-    @media (prefers-reduced-motion: reduce) {
-        * {
-            animation-duration: 0.01ms !important;
-            animation-iteration-count: 1 !important;
-            transition-duration: 0.01ms !important;
-        }
-    }
-
-    /* تحسينات للطباعة */
-    @media print {
-        body {
-            background: white !important;
-        }
-        .game-card {
-            box-shadow: none !important;
-            border: 1px solid #ddd;
-        }
-    }
-    </style>
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero-grid,.contact-box{grid-template-columns:1fr}
+  .hero{padding:50px 0 100px;text-align:center}
+  .cta{justify-content:center}
+  .contact .cta{justify-content:center}
+  .contact{text-align:center}
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .why-list{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .grid-4,.steps{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
+<body>
 
-<body itemscope itemtype="https://schema.org/WebApplication">
-    
-    <!-- محتوى مخفي لتحسين SEO -->
-    <div class="seo-content" itemprop="description">
-        لعبة الحيوانات الذكية - لعبة تعليمية ممتعة للأطفال لتعلم أسماء الحيوانات باللغة العربية.
-        تساعد اللعبة في تطوير مهارات القراءة والكتابة والإملاء لدى الأطفال من خلال تجربة تفاعلية مسلية.
-        العب الآن مجاناً بدون تنزيل!
-    </div>
+<header>
+  <div class="container nav">
+    <a href="#top" class="logo">أبو <span>فارس</span></a>
+    <ul>
+      <li><a href="#services">خدماتنا</a></li>
+      <li><a href="#why">لماذا نحن</a></li>
+      <li><a href="#steps">كيف نعمل</a></li>
+      <li><a href="#contact">اتصل بنا</a></li>
+    </ul>
+    <a class="btn btn-gold" href="tel:+966533146315">اتصل الآن</a>
+  </div>
+</header>
 
-    <div class="game-card" role="main" aria-label="لوحة لعبة الحيوانات الذكية">
-        <h1 itemprop="name">🐾 لعبة الحيوانات الذكية</h1>
-        
-        <div class="level-info">
-            <div class="level" id="level" aria-live="polite">المرحلة 1 من 12</div>
-            <div class="score">النقاط: <span id="score" aria-live="polite">0</span></div>
+<main id="top">
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>أبو فارس</h1>
+        <div class="tag">لنقل وشراء الأثاث المستعمل</div>
+        <p class="sub">فك وتركيب وتغليف داخل وخارج الرياض</p>
+        <p class="slogan">أثاثك أمانة ونحن نعتني بها</p>
+        <div class="cta">
+          <a class="btn btn-wa" href="https://wa.me/966533146315" target="_blank" rel="noopener">واتساب</a>
+          <a class="btn btn-line" href="tel:+966533146315">+966 533146315</a>
         </div>
-        
-        <div class="progress-container">
-            <div class="progress-bar" id="progress" role="progressbar" 
-                 aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
-        </div>
-        
-        <div class="animal-emoji" id="animalEmoji" aria-label="رمز تعبيري للحيوان"></div>
-        
-        <div class="target" id="target" aria-label="تعليمات اللعبة">
-            كوّن اسم الحيوان (3 حروف)<br>
-            <span class="hint">انقر على الحروف بالترتيب الصحيح</span>
-        </div>
-        
-        <div class="answer" id="answer" aria-live="polite" aria-atomic="true"></div>
-        
-        <div class="grid" id="grid" role="grid" aria-label="شبكة الحروف"></div>
-        
-        <div id="message" aria-live="assertive" aria-atomic="true"></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 480 300">
+          <rect x="20" y="70" width="250" height="150" rx="10" fill="#fff"/>
+          <rect x="34" y="84" width="222" height="122" rx="6" fill="#e9e3d2"/>
+          <rect x="50" y="130" width="60" height="76" fill="#c79a5b"/>
+          <rect x="120" y="150" width="50" height="56" fill="#d8b27a"/>
+          <rect x="180" y="110" width="64" height="96" fill="#b88547"/>
+          <path d="M270 120h80l50 50v50H270z" fill="#fff"/>
+          <path d="M282 132h60l36 36h-96z" fill="#9db4cf"/>
+          <rect x="20" y="220" width="380" height="14" fill="#f2b632"/>
+          <circle cx="110" cy="245" r="26" fill="#0b1220"/><circle cx="110" cy="245" r="11" fill="#f2b632"/>
+          <circle cx="340" cy="245" r="26" fill="#0b1220"/><circle cx="340" cy="245" r="11" fill="#f2b632"/>
+        </svg>
+      </div>
     </div>
+    <svg class="skyline" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 70V50h120V35h30v15h90V25h20V10h20v15h20v25h120V40h40v10h100V30h30V15h10V0h10v15h10v15h30v20h160V38h30v12h120V30h20v20h80V42h60v28z"/>
+    </svg>
+  </div>
 
-    <script>
-    // البيانات المنظمة للعبة
-    const gameSchema = {
-        "@context": "https://schema.org",
-        "@type": "EducationalGame",
-        "name": "لعبة الحيوانات الذكية",
-        "description": "لعبة تعليمية تفاعلية لتعليم الأطفال أسماء الحيوانات باللغة العربية",
-        "applicationCategory": "EducationalGame",
-        "operatingSystem": "Any",
-        "permissions": "none",
-        "countriesSupported": "العالم العربي",
-        "educationalAlignment": {
-            "@type": "AlignmentObject",
-            "alignmentType": "teaches",
-            "educationalFramework": "المنهج التعليمي العربي",
-            "targetDescription": "تعلم أسماء الحيوانات ومهارات القراءة العربية"
-        }
-    };
-
-    // إضافة المخطط إلى الصفحة
-    document.addEventListener('DOMContentLoaded', function() {
-        const script = document.createElement('script');
-        script.type = 'application/ld+json';
-        script.textContent = JSON.stringify(gameSchema);
-        document.head.appendChild(script);
-    });
-
-    const animals = [
-        {name: "قطة", emoji: "🐱", description: "حيوان أليف محبوب"},
-        {name: "أسد", emoji: "🦁", description: "ملك الغابة"},
-        {name: "فيل", emoji: "🐘", description: "أكبر الحيوانات البرية"},
-        {name: "كلب", emoji: "🐶", description: "صديق الإنسان الوفي"},
-        {name: "نمر", emoji: "🐯", description: "حيوان مفترس مخطط"},
-        {name: "ثعلب", emoji: "🦊", description: "حيوان ذكي ومكار"},
-        {name: "حمار", emoji: "🐴", description: "حيوان يستخدم للركوب والحمل"},
-        {name: "غزال", emoji: "🦌", description: "حيوان رشيق وسريع"},
-        {name: "أرنب", emoji: "🐰", description: "حيوان أليف سريع التكاثر"},
-        {name: "زرافة", emoji: "🦒", description: "أطول الحيوانات البرية"},
-        {name: "تمساح", emoji: "🐊", description: "زواحف مائية مفترسة"},
-        {name: "باندا", emoji: "🐼", description: "دببة صينية نادرة"}
-    ];
-
-    let level = 0;
-    let answer = "";
-    let score = 0;
-    let gameStarted = false;
-
-    // تعقب أحداث اللعبة لتحليل البيانات
-    const gameEvents = {
-        start: () => {
-            console.log('Game started');
-            gameStarted = true;
-        },
-        levelComplete: (levelNum, animalName) => {
-            console.log(`Level ${levelNum} completed: ${animalName}`);
-        },
-        gameComplete: (totalScore) => {
-            console.log(`Game completed with score: ${totalScore}`);
-        }
-    };
-
-    function shuffle(arr) {
-        return arr.sort(() => Math.random() - 0.5);
-    }
-
-    function startLevel() {
-        if (!gameStarted) gameEvents.start();
-        
-        answer = "";
-        document.getElementById("answer").textContent = "";
-        document.getElementById("answer").className = "answer";
-        document.getElementById("answer").setAttribute('aria-label', 'إجابة فارغة');
-        document.getElementById("message").innerHTML = "";
-        
-        // تحديث التقدم
-        const progressPercent = ((level) / animals.length) * 100;
-        document.getElementById("progress").style.width = `${progressPercent}%`;
-        document.getElementById("progress").setAttribute('aria-valuenow', progressPercent);
-        
-        document.getElementById("level").textContent = `المرحلة ${level + 1} من ${animals.length}`;
-        document.getElementById("level").setAttribute('aria-label', `المرحلة ${level + 1} من ${animals.length}`);
-        
-        const animal = animals[level];
-        document.getElementById("animalEmoji").textContent = animal.emoji;
-        document.getElementById("animalEmoji").setAttribute('aria-label', `رمز ${animal.name}`);
-        
-        document.getElementById("target").innerHTML = 
-            `كوّن اسم الحيوان (${animal.name.length} حروف)<br><span class="hint">انقر على الحروف بالترتيب الصحيح</span>`;
-        document.getElementById("target").setAttribute('aria-label', 
-            `كوّن اسم الحيوان، عدد الحروف ${animal.name.length}`);
-        
-        let letters = animal.name.split("");
-        const fillers = ["ب","م","ر","ل","ن","س","ت","ي","ك","د","و","ا","ط","ع","ف","ص","ق","ش","خ"];
-        
-        // إضافة حروف عشوائية حتى يصبح العدد 15 حرفًا
-        while (letters.length < 15) {
-            const randomLetter = fillers[Math.floor(Math.random() * fillers.length)];
-            // تجنب تكرار الحروف بشكل مفرط
-            if (!letters.includes(randomLetter) || Math.random() > 0.7) {
-                letters.push(randomLetter);
-            }
-        }
-        
-        letters = shuffle(letters);
-        
-        const grid = document.getElementById("grid");
-        grid.innerHTML = "";
-        
-        letters.forEach((l, index) => {
-            const div = document.createElement("button");
-            div.className = "box";
-            div.textContent = l;
-            div.setAttribute('aria-label', `حرف ${l}`);
-            div.setAttribute('role', 'gridcell');
-            div.setAttribute('tabindex', '0');
-            
-            // إضافة دعم لوحة المفاتيح
-            div.onkeydown = (e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    pickLetter(l, div);
-                }
-            };
-            
-            div.onclick = () => pickLetter(l, div);
-            grid.appendChild(div);
-        });
-        
-        // تحديث وصف الصفحة ديناميكيًا
-        updatePageDescription();
-    }
-
-    function updatePageDescription() {
-        const animal = animals[level];
-        const metaDescription = document.querySelector('meta[name="description"]');
-        if (metaDescription) {
-            metaDescription.content = `تعلم اسم ${animal.name} - ${animal.description}. العب الآن لعبة الحيوانات الذكية وتعلم أسماء الحيوانات بالعربية!`;
-        }
-    }
-
-    function pickLetter(letter, el) {
-        answer += letter;
-        document.getElementById("answer").textContent = answer;
-        document.getElementById("answer").setAttribute('aria-label', `الإجابة الحالية: ${answer}`);
-        el.classList.add("used");
-        el.setAttribute('tabindex', '-1');
-        
-        const correct = animals[level].name;
-        
-        // إذا كانت الإجابة خاطئة
-        if (!correct.startsWith(answer)) {
-            document.getElementById("answer").classList.add("wrong");
-            document.getElementById("message").innerHTML = 
-                `<div class="wrong" style="padding:10px;border-radius:10px;margin-top:15px">
-                 ❌ حاول مرة أخرى! الإجابة الصحيحة: ${correct}
-                 </div>`;
-            document.getElementById("message").setAttribute('aria-label', `خطأ، حاول مرة أخرى. الإجابة الصحيحة هي ${correct}`);
-            
-            setTimeout(() => {
-                // خصم نقاط عند الخطأ
-                if (score > 0) score -= 2;
-                document.getElementById("score").textContent = score;
-                document.getElementById("score").setAttribute('aria-label', `النقاط: ${score}`);
-                startLevel();
-            }, 1500);
-            return;
-        }
-        
-        // إذا كانت الإجابة صحيحة
-        if (answer === correct) {
-            // إضافة نقاط
-            score += 10;
-            document.getElementById("score").textContent = score;
-            document.getElementById("score").setAttribute('aria-label', `النقاط: ${score}`);
-            
-            // تسجيل إكمال المستوى
-            gameEvents.levelComplete(level + 1, correct);
-            
-            // عرض رسالة النجاح
-            document.getElementById("message").innerHTML = 
-                `<div class="success">🎉 أحسنت! لقد كسبت 10 نقاط 🎉</div>`;
-            document.getElementById("message").setAttribute('aria-label', `أحسنت! إجابة صحيحة. لقد ربحت 10 نقاط`);
-            
-            // تحديث محتوى SEO
-            updatePageDescription();
-            
-            // الانتقال للمرحلة التالية
-            setTimeout(() => {
-                level++;
-                if (level < animals.length) {
-                    startLevel();
-                } else {
-                    // نهاية اللعبة
-                    gameEvents.gameComplete(score);
-                    document.getElementById("grid").innerHTML = "";
-                    document.getElementById("target").innerHTML = "";
-                    document.getElementById("animalEmoji").textContent = "🏆";
-                    document.getElementById("animalEmoji").setAttribute('aria-label', 'كأس الفوز');
-                    document.getElementById("progress").style.width = "100%";
-                    document.getElementById("progress").setAttribute('aria-valuenow', 100);
-                    
-                    let finalMessage = `<div class="finish">🎊 مبروك! أنهيت كل المراحل 🎊<br>`;
-                    finalMessage += `<div style="font-size:20px;margin-top:15px;color:#ff9800">النقاط النهائية: ${score}</div>`;
-                    
-                    if (score >= animals.length * 10) {
-                        finalMessage += `<div style="font-size:18px;margin-top:10px;color:#4caf50">🌟 أداء رائع! حصلت على الدرجة الكاملة!</div>`;
-                    } else if (score >= animals.length * 7) {
-                        finalMessage += `<div style="font-size:18px;margin-top:10px;color:#2196f3">👍 جيد جداً! يمكنك تحسين النتيجة!</div>`;
-                    } else {
-                        finalMessage += `<div style="font-size:18px;margin-top:10px;color:#ff9800">💪 حاول مرة أخرى لتحسين نتيجتك!</div>`;
-                    }
-                    
-                    finalMessage += `<button onclick="restartGame()" style="margin-top:20px;padding:12px 25px;background:#2196f3;color:white;border:none;border-radius:10px;font-size:18px;cursor:pointer" aria-label="إعادة تشغيل اللعبة">العب مرة أخرى</button></div>`;
-                    
-                    document.getElementById("message").innerHTML = finalMessage;
-                    document.getElementById("message").setAttribute('aria-label', `تهانينا! أكملت جميع المستويات. نقاطك النهائية ${score}`);
-                    
-                    // تحديث عنوان الصفحة عند الانتهاء
-                    document.title = `أكملت اللعبة! - ${score} نقطة | لعبة الحيوانات الذكية`;
-                }
-            }, 1500);
-        }
-    }
-
-    // دالة إعادة التشغيل
-    window.restartGame = function() {
-        level = 0;
-        score = 0;
-        gameStarted = false;
-        document.title = "لعبة الحيوانات الذكية - تعلم أسماء الحيوانات بالعربية";
-        startLevel();
-    };
-
-    // بدء اللعبة
-    document.addEventListener('DOMContentLoaded', function() {
-        // تحسين تجربة المستخدم الأولية
-        setTimeout(() => {
-            document.getElementById("message").innerHTML = 
-                '<div style="background:#e8f5e9;padding:10px;border-radius:10px;margin-top:10px;color:#2e7d32">💡 انقر على الحروف لتكوين اسم الحيوان بالترتيب الصحيح!</div>';
-        }, 500);
-        
-        startLevel();
-    });
-
-    // دعم خدمة Worker لتخزين النتائج (للتحليلات المستقبلية)
-    if ('serviceWorker' in navigator) {
-        window.addEventListener('load', function() {
-            // يمكن هنا إضافة Service Worker لتخزين النتائج محلياً
-            console.log('Service Worker supported - يمكن إضافة الميزات المتقدمة لاحقاً');
-        });
-    }
-
-    // إضافة تصريحات الوصول
-    document.body.setAttribute('aria-busy', 'false');
-    document.body.setAttribute('role', 'application');
-    </script>
-
-    <!-- نصوص إضافية لتحسين SEO (غير مرئية للمستخدم) -->
-    <div style="display:none;" aria-hidden="true">
-        <h2>لعبة تعليمية عربية مجانية</h2>
-        <p>تعلم أسماء الحيوانات باللغة العربية مع لعبة الحيوانات الذكية، العاب تعليمية للأطفال، ألعاب عربية تعليمية مجانية، تطوير مهارات القراءة العربية، ألعاب تعليمية تفاعلية، العاب أطفال تعليمية، لعبة حيوانات للأطفال، تعليم اللغة العربية للأطفال</p>
-        <ul>
-            <li>قطة</li>
-            <li>أسد</li>
-            <li>فيل</li>
-            <li>كلب</li>
-            <li>نمر</li>
-            <li>ثعلب</li>
-            <li>حمار</li>
-            <li>غزال</li>
-            <li>أرنب</li>
-            <li>زرافة</li>
-            <li>تمساح</li>
-            <li>باندا</li>
-        </ul>
+  <section class="services" id="services">
+    <div class="container">
+      <div class="title">
+        <h2>خدماتنا</h2>
+        <p>كل ما يحتاجه أثاثك من البيت القديم إلى البيت الجديد</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
+          <h3>نقل الأثاث</h3><p>بأمان وسرعة داخل الرياض وخارجها</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></div>
+          <h3>فك الأثاث</h3><p>لجميع أنواع الأثاث بدون تلف</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.5 2.5-2.2-.6-.6-2.2z"/></svg></div>
+          <h3>تركيب الأثاث</h3><p>باحترافية ودقة في مكانه الجديد</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M6 11V8a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v3"/><path d="M4 11h16v6H4zM6 17v3M18 17v3"/></svg></div>
+          <h3>التغليف</h3><p>بأعلى معايير الأمان لحماية أثاثك</p>
+        </article>
+      </div>
     </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="container">
+      <div class="title">
+        <h2>لماذا أبو فارس؟</h2>
+        <p>نتعامل مع أثاثك كأنه أثاثنا</p>
+      </div>
+      <div class="why-list">
+        <div class="why-item"><h3>أمانة في التعامل</h3><p>أثاثك أمانة عندنا، ونحرص على وصوله كما سلّمته لنا.</p></div>
+        <div class="why-item"><h3>سرعة في التنفيذ</h3><p>فريق منظم ينهي النقل في الوقت المتفق عليه.</p></div>
+        <div class="why-item"><h3>شراء الأثاث المستعمل</h3><p>تريد التخلص من أثاثك القديم؟ نشتريه منك بسعر مناسب.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="container">
+      <div class="title">
+        <h2>كيف نعمل</h2>
+        <p>أربع خطوات بسيطة</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>تواصل معنا</h3><p>اتصل أو راسلنا على واتساب</p></div>
+        <div class="step"><h3>الفك والتغليف</h3><p>نفك الأثاث ونغلفه بعناية</p></div>
+        <div class="step"><h3>النقل</h3><p>ننقله بأمان إلى موقعك الجديد</p></div>
+        <div class="step"><h3>التركيب</h3><p>نركبه ونرتبه في مكانه</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-box">
+      <div>
+        <h2>تواصل معنا الآن</h2>
+        <p>اطلب عرض سعر مجاني لنقل أثاثك</p>
+        <a class="phone" href="tel:+966533146315">+966 533146315</a>
+        <div class="cta">
+          <a class="btn btn-wa" href="https://wa.me/966533146315" target="_blank" rel="noopener">راسلنا على واتساب</a>
+          <a class="btn btn-line" href="tel:+966533146315">اتصل بنا</a>
+        </div>
+      </div>
+      <div class="area">
+        <h3>منطقة الخدمة</h3>
+        <p>المملكة العربية السعودية، داخل وخارج الرياض.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">جميع الحقوق محفوظة &copy; <b>أبو فارس</b> لنقل وشراء الأثاث المستعمل</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/966533146315" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.8 1 1-3.7-.3-.4A10.7 10.7 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-1-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.200 2.800 6.400 6.400 0 0 0 1.300 3.400 14.600 14.600 0 0 0 5.600 4.900c2.100.9 2.900 1 3.900.8a3.300 3.300 0 0 0 2.200-1.600 2.700 2.700 0 0 0 .2-1.600c-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
 </body>
 </html>
